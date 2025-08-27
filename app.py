@@ -31,7 +31,7 @@ except (AttributeError, KeyError):
 
 # --- INTERFAZ DE LA APLICACIÓN ---
 st.set_page_config(page_title="Ejecutor de API", layout="centered")
-st.title('🚀 Ejecutor de Peticiones a SimpliRoute')
+st.title('🚀 Bloqueo de ediciones LVP')
 
 # Verificamos si las cuentas se cargaron correctamente
 if CUENTAS is None:
