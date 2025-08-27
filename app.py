@@ -49,7 +49,7 @@ cuenta_seleccionada_nombre = st.selectbox(
 
 valor_unico = st.radio(
     'Selecciona el valor a enviar para ambas peticiones:',
-    ('True', 'False'),
+    ('Bloquear', 'Desbloquear'),
     horizontal=True
 )
 st.markdown("---")
